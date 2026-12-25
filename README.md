@@ -2,7 +2,7 @@
 
 I build AI agents that automate security testing — vulnerability scanners, pen-test engines, and agentic workflows powered by LLMs.
 
-By day I ship production AI security tooling at [Prescient Security](https://www.prescientsecurity.com/). Here I explore the same stack in the open: LLM-powered agents, RAG pipelines, evaluation harnesses, and small tools that solve real problems.
+By day I ship production AI security tooling at [Prescient Security](https://www.prescientsecurity.com/) (previously at Infosys). Here I explore the same stack in the open: LLM-powered agents, RAG pipelines, evaluation harnesses, and small tools that solve real problems.
 
 ## What I'm working on (Dec 2026)
 
