@@ -17,7 +17,7 @@ By day I ship production AI security tooling at [Prescient Security](https://www
 
 ## Get in touch
 
-- 💼 [LinkedIn](https://linkedin.com/in/seetaram-durvasula)
+- 💼 [LinkedIn](https://www.linkedin.com/in/seetaramamurthy-durwasula-2971241b4/)
 - 📧 Reach me via [GitHub issues](https://github.com/sriram613/sriram613/issues) or connect on LinkedIn
 
 <!-- Last reviewed: 2026-12-25. Review triggers: new project launch, role change, job search. Owner: @sriram613 -->
