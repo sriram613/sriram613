@@ -1,4 +1,4 @@
-# Hey, I'm Seetaram 👋
+# Hey, I'm Sriram 👋
 
 I build AI agents that automate security testing — vulnerability scanners, pen-test engines, and agentic workflows powered by LLMs.
 
