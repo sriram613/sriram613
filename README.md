@@ -1,23 +1,23 @@
-# Hey, I'm Sriram 👋
+# Hi, I'm Sriram 👋
 
-I build AI agents that automate security testing — vulnerability scanners, pen-test engines, and agentic workflows powered by LLMs.
+I design and build AI systems end to end: multi-agent architectures, retrieval pipelines, evaluation loops, and the infrastructure that keeps them reliable in production.
 
-By day I ship production AI security tooling at [Prescient Security](https://www.prescientsecurity.com/) (previously at Infosys). Here I explore the same stack in the open: LLM-powered agents, RAG pipelines, evaluation harnesses, and small tools that solve real problems.
+I'm currently at [Prescient Security](https://www.prescientsecurity.com/) (previously at Infosys), where I architect production agentic systems, including AI-driven security testing. Here I explore the same ideas in the open through small, working AI products.
 
-## What I'm working on (Dec 2026)
+## What I focus on
 
-- 🔒 **AI-powered security tools** — agents that reason about vulnerabilities, not just scan for signatures
-- 🤖 **Agentic workflows** — multi-step LLM pipelines with tool use, structured output, and human-in-the-loop
-- 📊 **LLM evaluation** — measuring when AI agents actually work vs. when they hallucinate
-- 🛠️ **Python + pydantic-ai** — building reliable AI systems with type-safe, testable agent code
+- 🧠 **Agent architecture**: multi-agent orchestration, tool use, structured output, model routing and fallbacks
+- 📚 **Retrieval and knowledge systems**: RAG pipelines, chunking strategies, grounding answers in real sources
+- 📊 **Evaluation and reliability**: critic agents, guardrails, measuring when an agent actually works and when it hallucinates
+- ☁️ **Production AI infrastructure**: model APIs behind typed services, containerised deploys, infrastructure as code
 
 ## Stack
 
-`Python` · `pydantic-ai` · `LangChain` · `RAG` · `Claude / GPT / Nova` · `FastAPI` · `AWS Bedrock` · `Docker` · `Terraform`
+`Python` · `pydantic-ai` · `LangChain` · `Claude / GPT / Nova` · `AWS Bedrock` · `FastAPI` · `Docker` · `Terraform` · `GitHub Actions`
 
 ## Get in touch
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/seetaramamurthy-durwasula-2971241b4/)
-- 📧 Reach me via [GitHub issues](https://github.com/sriram613/sriram613/issues) or connect on LinkedIn
+- 📧 Open an [issue](https://github.com/sriram613/sriram613/issues) or message me on LinkedIn
 
 <!-- Last reviewed: 2026-12-25. Review triggers: new project launch, role change, job search. Owner: @sriram613 -->
